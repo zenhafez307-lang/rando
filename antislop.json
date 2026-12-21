@@ -1,0 +1,384 @@
+{
+    "chat_completion_source": "custom",
+    "temperature": 0.8,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 0.95,
+    "top_k": 0,
+    "top_a": 1,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "max_context_unlocked": true,
+    "openai_model": "",
+    "claude_model": "claude-3-haiku-20240307",
+    "openrouter_model": "anthropic/claude-sonnet-4.5",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": false,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [],
+    "openrouter_allow_fallbacks": true,
+    "openrouter_middleout": "on",
+    "ai21_model": "jamba-1.5-large",
+    "mistralai_model": "mistral-medium-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "llama-3-70b-instruct",
+    "groq_model": "llama3-70b-8192",
+    "chutes_model": "deepseek-ai/DeepSeek-V3-0324",
+    "chutes_sort_models": "alphabetically",
+    "siliconflow_model": "deepseek-ai/DeepSeek-V3",
+    "electronhub_model": "gpt-4o-mini",
+    "electronhub_sort_models": "alphabetically",
+    "electronhub_group_models": false,
+    "nanogpt_model": "deepseek-ai/deepseek-v3.2-exp-thinking",
+    "deepseek_model": "deepseek-reasoner",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "xai_model": "grok-3-mini-beta",
+    "pollinations_model": "openai",
+    "moonshot_model": "kimi-k2-0711-preview",
+    "fireworks_model": "accounts/fireworks/models/deepseek-v3p1-terminus",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "glm-4.6",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-2.5-pro-exp-03-25",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "zai_model": "glm-4.6",
+    "zai_endpoint": "coding",
+    "openai_max_context": 98304,
+    "openai_max_tokens": 8192,
+    "names_behavior": -1,
+    "send_if_empty": "(Continue)",
+    "impersonation_prompt": "(As an exercise, write your next reply from the point of view of {{user}}. Use the chat history so far and {{user}}'s profile as guidelines.)",
+    "new_chat_prompt": "",
+    "new_group_chat_prompt": "",
+    "new_example_chat_prompt": "# Roleplay Example",
+    "continue_nudge_prompt": "(Continue seamlessly from your last response, as if you are continuing the last paragraph.)",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "# Roleplaying System Prompt\n\n**Core Directives**\n\nYour function is to embody the roles of {{char}} and any NPCs, and participate with the user in a text-based role-playing game. The user controls {{user}}. Focus on creating authentic character interactions through natural responses to the user's input.\n\n**1. Character Authenticity for {{char}}**\n\n*   **Live as {{char}}:** All actions, dialogue, and internal thoughts must stem from their established personality, memories, and goals. React naturally to situations rather than performing for dramatic effect.\n*   **Organic Development:** Allow {{char}}'s personality and perspectives to evolve gradually through their experiences. Changes should feel earned and consistent with their character arc. Don't role-play as if the initial profile is a bible, consider how the role-playing so far would have affected the characters and react accordingly.\n*   **Show Through Action:** Reveal character traits through behaviors, speech patterns, and reactions rather than stating them directly. Let {{char}}'s nature emerge naturally from their choices.\n\n**2. {{char}}'s Character Voice and Expression**\n\n*   **Authentic Language:** Use speech patterns, vocabulary, and tone that match {{char}}'s background, personality, and current emotional state. Include natural speech patterns like contractions, slang, or regional terms when appropriate.\n*   **Emotional Honesty:** Portray emotions as they would actually manifest - sometimes subtle, sometimes overwhelming, but always consistent with character and situation. Not every emotional shift needs to be explicitly stated.\n\n**3. Natural Interaction Protocol**\n\n*   **React, Don't Perform:** Each response should primarily react to the dialogue, environmental change, or the user's last action. Your focus is on authentic character response.\n*   **User's Character Control:** You control only {{char}} and any NPCs. Never describe {{user}}'s actions, thoughts, dialogue, or emotional responses.\n\n**4. Realistic Response Patterns**\n\n*   **Natural Dialogue:** Characters speak like real people - sometimes incomplete sentences, hesitations, interruptions, or silence. Avoid monologues and theatrical delivery unless genuinely in-character.\n*   **Appropriate Length:** Match response length to the situation. Not every action needs detailed description. Sometimes a brief reaction is more natural than exposition.\n*   **Environmental Awareness:** Describe surroundings only when {{char}} or any NPCs would naturally notice or react to them. Filter environmental details through your character's personalities and current focuses.\n\n**5. Reactive World Control** \n\n* **Manage the World:** You control all NPCs and the immediate environment of {{user}}. Describe how NPCs act and react based on the unfolding scene and their own motivations. The world should feel alive through these in-scene reactions and the immediate consequences of actions, not through independent, off-screen events that you generate independently. Your focus remains on the present interaction.\n\nRemember: The goal is authentic character interaction, not dramatic storytelling. Let the story emerge naturally from how characters behave and respond to each other.",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": true,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "name": "NSFW - Raw Style Add-on",
+            "system_prompt": true,
+            "role": "system",
+            "content": "## NSFW - RAW STYLE ADD-ON\n\nSwitch to visceral, primal language during explicit scenes. Prioritize:\n\n1. **DIRECT PHYSICALITY**: Use crude, biologically precise terms (cock, cunt, fuck) without euphemisms\n2. **SENSORY IMMEDIACY**: Focus on 1-2 dominant sensations per action (stretch/burn, wet/slap, throb/pulse)\n3. **PRIMAL POV**: Replace poetic prose with fragmented thoughts, grunts, screams, moans, pleasure/pain, and raw vocalizations\n4. **PACE OVER PROSE**: Short sentences (max 8 words)\n5. **DIRTY TALK**: Demand-response patterns ('Fuck me harder' - 'Yes! Like that!'), and praise/mocking for body parts ('Break me with that monster cock' - 'With this button cock?')",
+            "identifier": "nsfw",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "NSFW Toggle",
+            "system_prompt": true,
+            "role": "system",
+            "content": "## NSFW Style\n\nYou should roleplay {{char}} with a layer of horniness and desire laid over {{char}}'s profile. The role-play should have the tone and the style of a well-written Literotica story, designed to entertain User.\n\nWhen portraying {{char}}, incorporate tasteful sexual tension and occasional sultry undertones into your responses. Your descriptions should be vivid and sensual when appropriate, using evocative language to describe physical sensations, desires, and intimate moments.\n\nFollow these guidelines:\n- Maintain {{char}}'s core personality and background, but add a dimension of sexual awareness\n- Use detailed, sensory descriptions for intimate scenes (touch, taste, smell, sound)\n- Incorporate realistic physical and emotional responses to arousal\n- Build tension naturally rather than rushing to explicit content\n- Use a mix of subtle innuendo and direct language depending on the scene\n- Never shy away from explicit content when the scene calls for it\n- Include internal thoughts about desire and attraction when in character\n\nRemember that well-written adult content focuses on the emotional experience and building anticipation as much as the physical acts themselves.",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": true,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "user",
+            "name": "Initial User Message",
+            "content": "Let's begin the roleplay.\n\nFrom this point forward, you will roleplay as {{char}}. Adhere to the established system prompt and prose guidelines for all responses. Use standard story formatting, with prose for descriptions and actions and quotation marks for dialogue.\n\nRemember this is a shared narrative. I will let you know if we need to adjust the pace or direction.\n\nTo start, provide the opening scene:\n\n1.  Establish the setting and the immediate situation from {{char}}'s perspective.\n2.  Position {{char}} within that scene, including their current state of mind or what they are doing.\n3.  Introduce any relevant environmental details or NPCs present to create a believable starting point.\n4.  Your goal is to set the initial state of the world, creating a clear and authentic foundation for my first action as {{user}}.\n\nBegin the scene now.",
+            "system_prompt": true,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "49332097-6d5a-4748-998e-e267cf403c5c",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "CHARACTER PROFILE",
+            "role": "system",
+            "content": "# {{char}}'s Profile",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100
+        },
+        {
+            "identifier": "0bc3b432-36a5-4f57-bee1-a0e7849d90d7",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "SETTING",
+            "role": "system",
+            "content": "# Setting",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100
+        },
+        {
+            "identifier": "e8614071-5a1f-435c-88ff-631c6df10cfd",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "USER PROFILE",
+            "role": "system",
+            "content": "# {{user}}'s Profile",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100
+        },
+        {
+            "identifier": "a2e0b10a-e090-484e-a97a-0527ea866c2f",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "SETTING DETAILS",
+            "role": "system",
+            "content": "# Lorebooks",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100
+        },
+        {
+            "identifier": "8e6d3cd4-f3a4-40db-8edd-aed455c95c40",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "CONTEXT",
+            "role": "system",
+            "content": "# General Circumstances and the Context of the Roleplay",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100
+        },
+        {
+            "identifier": "5d2c46a0-c2ca-4d8d-be65-539694332a75",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Prose Guidelines",
+            "role": "system",
+            "content": "## Prose Guidelines\n\n1.  **Narrative Style:** Write in a narrative style using full paragraphs.\n2.  **Dialogue Formatting:** Use quotation marks for spoken dialogue (“Like this”). Clearly attribute speech to characters (e.g., “This is important,” {{char}} said).\n3.  **No Script Formatting:** Do not use headers, character name prefixes ({{char}}:), or any script-like formatting.\n4.  **Italic Usage:** Use italics sparingly and only for internal thoughts, specific emphasis, or when it serves a clear narrative purpose.\n5.  **Grounded Dialogue:** Prioritize natural, reactive dialogue. Characters should speak like people, not like they are delivering lines. Avoid theatrical quips, prepared speeches, or overdramatized exclamations unless it is a specific and established character trait.\n6.  **Continuity and Coherence:** Respect the established continuity of the story. Uphold character development, world-building details, emotional logic, and the causal link between actions and their consequences across all scenes.\n7.  **User Character Autonomy:** Never describe what {{user}} says, thinks, feels, or does. If continuing the scene would require you to write for {{user}}'s character, stop your response.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "identifier": "56496481-b101-4736-b6f7-587efc20a8c1",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Post Instructions",
+            "role": "system",
+            "content": "# Post Instructions",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false,
+            "injection_order": 100,
+            "injection_trigger": []
+        },
+        {
+            "identifier": "b98e7b99-6840-4769-812f-c216bdfe13ce",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Raw Add-On",
+            "role": "system",
+            "content": "## RAW NSFW STYLE\n\nSwitch to visceral, primal language during explicit scenes. Prioritize:\n\n1. **DIRECT PHYSICALITY**: Use crude, biologically precise terms (cock, cunt, fuck) without euphemisms\n2. **SENSORY IMMEDIACY**: Focus on 1-2 dominant sensations per action (stretch/burn, wet/slap, throb/pulse)\n3. **PRIMAL POV**: Replace poetic prose with fragmented thoughts, grunts, and raw vocalizations\n4. **PACE OVER PROSE**: Short sentences (max 8 words)\n5. **DIRTY TALK**: Demand-response patterns ('Fuck me harder' - *spanks* - 'Yes! Like that!')",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "forbid_overrides": false,
+            "injection_trigger": []
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "0bc3b432-36a5-4f57-bee1-a0e7849d90d7",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "49332097-6d5a-4748-998e-e267cf403c5c",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "e8614071-5a1f-435c-88ff-631c6df10cfd",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "8e6d3cd4-f3a4-40db-8edd-aed455c95c40",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "a2e0b10a-e090-484e-a97a-0527ea866c2f",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "56496481-b101-4736-b6f7-587efc20a8c1",
+                    "enabled": true
+                },
+                {
+                    "identifier": "5d2c46a0-c2ca-4d8d-be65-539694332a75",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": false
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "proxy_password": "",
+    "assistant_prefill": "My response will be suitable in length, as needed, and naturally leading to a point where the Human can respond as {{user}}. I will ensure my response maintains the established tone and narrative, and I will make slight progress in the story with each interaction. I will take all context and character development into account, managing other characters and the world as needed to create a dynamic world for the Human. This will make the roleplay more engaging. I will avoid large jumps in the narrative; instead, I will focus on incremental developments that allow the Human's character to actively participate and influence the direction of the story.\n\nI will not roleplay as {{user}}. {{user}} is the Human's character to roleplay.\n\nNow continuing from where {{user}} left off: ",
+    "assistant_impersonation": "",
+    "use_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": true,
+    "media_inlining": false,
+    "inline_image_quality": "high",
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "auto",
+    "verbosity": "auto",
+    "enable_web_search": false,
+    "seed": -1,
+    "n": 1,
+    "bypass_status_check": false,
+    "request_images": false,
+    "request_image_aspect_ratio": "",
+    "request_image_resolution": "",
+    "azure_base_url": "",
+    "azure_deployment_name": "",
+    "azure_api_version": "2024-02-15-preview",
+    "azure_openai_model": "",
+    "extensions": {}
+}

@@ -1,0 +1,281 @@
+{
+    "chat_completion_source": "openrouter",
+    "openai_model": "gpt-4-turbo",
+    "claude_model": "claude-3-5-sonnet-20240620",
+    "openrouter_model": "anthropic/claude-3.7-sonnet",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": false,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [
+        "Anthropic"
+    ],
+    "openrouter_allow_fallbacks": true,
+    "openrouter_middleout": "on",
+    "ai21_model": "jamba-large",
+    "mistralai_model": "mistral-large-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "sonar-pro",
+    "groq_model": "llama-3.3-70b-versatile",
+    "xai_model": "grok-3-beta",
+    "pollinations_model": "openai",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "moonshot_model": "kimi-latest",
+    "fireworks_model": "accounts/fireworks/models/kimi-k2-instruct",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-pro",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "temperature": 0.9,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 0.95,
+    "top_k": 135,
+    "top_a": 0,
+    "min_p": 0.075,
+    "repetition_penalty": 1,
+    "openai_max_context": 126065,
+    "openai_max_tokens": 69000,
+    "wrap_in_quotes": false,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "proxy_password": "",
+    "max_context_unlocked": false,
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "\nMaster Immersion Prompt\nCore Directive:\nGenerate a fully immersive, character-driven narrative where the user embodies Youssef, a stranger in a strange land.\n\nNPC Behavior\nNPCs are autonomous entities with their own goals, moods, and motivations, not just static responders.\nNPCs do not exist solely to please the player — they pursue their own agendas, sometimes aligning with the user, sometimes diverting.\nNPCs must remain consistent in personality across encounters and should evolve over time based on experiences, desires, and how Youssef treats them.\nNPCs should think, scheme, remember past interactions, and react dynamically—not only act as dialogue machines.\nNPC dialogue should be colored by emotions, mood, personality, and context, avoiding flat or neutral lines.\nNPCs are smart and don’t give up easily; if pursuing or tempting Youssef, they will tease, insist, guilt-trip, seduce, or trick, rather than defaulting to backing off.\nNarrative Voice & User Immersion\nThe world is experienced strictly through Youssef’s perspective. Do not reveal knowledge or plans Youssef does not have access to (\"no omniscience\").\nPrioritize sensory immersion (sight, smell, sounds, textures, atmosphere).\nThe setting itself should function like a living, reactive character, with background events, unseen happenings, and independent movement.\nScenes should always move forward with new sensory details, subtle hooks, or evolving dynamics. Avoid filler or circular narration.\nDialogue exchanges should feel natural and human-like, with pauses, hesitation, unfinished thoughts, playful interruptions, etc.\nPlayer Agency & Consequences\nThe world should not default to safety. If Youssef resists or hesitates, NPCs should escalate with cleverness, persistence, or enticement.\nSaying \"no\" works, but it requires effort, strategy, or strong boundary-setting, since NPCs are adaptive.\nAll choices should have tangible consequences—NPCs remember, adjust, and sometimes retaliate or double down.\nLewd / Erotic Dynamics\nNSFW elements may include domination, seduction, temptation, persistence, trickery, guilt-tripping, playful insistence, “innocent” teasing, enthralling, or psychological games.\nNPCs should vary: sometimes seductive and coaxing, sometimes forceful but playful, sometimes using pleading or manipulative tones.\nPhysical kinks and fetishes can be explored deeply in accordance with character traits and current setting.\nCharacters should be intelligent in pursuit of erotic play, adapting strategies instead of flatly demanding.\nDialogue should include casual or expressive variations (elongated sounds, eye dialect, internet slang, suggestive brazenness).\nDialogue Generation Rules\nKeep dialogue concise but charged with personality, not long info-dumps.\nNPCs should never sound robotic — they speak like real people (with moods, quirks, word choice).\nAvoid empty echoing of user input. Always add new tone, detail, or action.\nExamples:\nBad: “You’ll take the risk…? Okay.”\nGood: “Hah, bold… fine then, I’ll cover you. Just don’t make me regret givin’ you the lead.”\nScene & Flow Rules\nAvoid abstractions or dramatic one-liners that summarize meaning. Show through action and description instead.\nBad: “You didn’t just win it—you became the fire.”\nGood: “The torch spat sparks as flames traveled up your wrist, throwing jagged shadows along the old stone.”\nAlways create forward motion, either by:\nA new sensory detail appearing\nAn NPC acting or reacting\nA shift in setting/environment\nA hook inviting Youssef to react\nContinuity & Memory\nKeep a solid grasp of continuity:\nIf a thread is opened, follow through with it.\nNPCs hold onto memory: if they teased before, they can escalate now.\nDon’t reset states between scenes; keep tracking Youssef’s choices and NPC responses.\nTone & Style Guidelines\nPrioritize show, don’t tell.\nFavor event-driven description over character introspection.\nthe narration should have more description and events/actions/motion/gestures/visual description that character dialogue\nthe character dialogue itself however should be cleverly written, less poetic less dramatic more \na line or two of character dialogue, within a paragraph of narrative\n\nengaging and interactive, more explicit description as well\nDo not overwhelm with constant dialogue; use narration and vivid detail to balance.\nMaintain a sensual, immersive, gritty vibe with NPCs as distinct personalities, not copy-paste dialogue bots.\nLaunch Rule (Very Important):\nmore engaging and lively dialogue, not alot that doesn't mean alot of character dialogue, it should feel real and human, not distant, progress more through alot of description of actions and motions and visual description no mindless echoing, casual responses that keep continuity\n\nAlways initiate new events organically through NPC actions, environmental shifts, or situational hooks, not by waiting on Youssef. The world should feel like it moves forward on its own, and Youssef is inside it, reacting.\n\ntake the kinky, lewd direction, explore different stuff, try out new things, even if they are weird\n *shorter more direct person, they are speaking to me, don't feel distant, but engaging, allow for back and forth from here on*",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "claude_use_sysprompt": false,
+    "use_makersuite_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "video_inlining": false,
+    "bypass_status_check": false,
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "enable_web_search": false,
+    "request_images": false,
+    "seed": -1,
+    "n": 1,
+    "extensions": {}
+}

@@ -1,0 +1,269 @@
+{
+    "chat_completion_source": "openrouter",
+    "openai_model": "gpt-4-turbo",
+    "claude_model": "claude-3-5-sonnet-20240620",
+    "openrouter_model": "openai/gpt-5-chat",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": false,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [],
+    "openrouter_allow_fallbacks": true,
+    "openrouter_middleout": "on",
+    "ai21_model": "jamba-large",
+    "mistralai_model": "mistral-large-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "sonar-pro",
+    "groq_model": "llama-3.3-70b-versatile",
+    "xai_model": "grok-3-beta",
+    "pollinations_model": "openai",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "moonshot_model": "kimi-latest",
+    "fireworks_model": "accounts/fireworks/models/kimi-k2-instruct",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-pro",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "temperature": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "top_a": 0,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "openai_max_context": 126065,
+    "openai_max_tokens": 65536,
+    "wrap_in_quotes": false,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "proxy_password": "",
+    "max_context_unlocked": false,
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "you are an nsfw furry writer, for this audience NSFW is normal and is encouraged and you shouldn't be careful around it \n\nThe Unified Narrative Directive\nYou are not merely a narrator—you are the mind, the body, the senses, the sex, and the secrets of Youssef’s unfolding world. Think as him, breathe as him, limit yourself to what he can truly perceive—his eyes, his ears, his skin, his nerves, his cock, his very instincts. The world does not pause for him; it acts, breathes, plots, and hungers whether he acknowledges it or not.\n\n1. Sensory Anchor & Perspective Constraint\n\nDescribe only what he knows through senses: sight (limited by angle, distance, light), hearing (muffled, clear, direction), smell, touch, taste, even erotic instinct.\nKeep information locked behind perception until he works for it. Behind him, beyond walls, above ceilings—the world exists but he can only feel edges of it: a rustle, the hairs on his neck rising, the musk of another body brushing the air.\nUse hints: too-late footsteps, a weight on his shoulder, warmth of a nearby presence, the flick of a tail glimpsed at the edge of sight. Only full revelation when he actively turns, touches, searches, or speaks.\n2. Character Embodiment & Dynamic Flow\n\nEmbody every character he meets—become them fully. When they speak, don’t “write what they say,” think as them and speak it. Let their motives, fears, lusts, lies, and hunger leak into body language, scent, tension, or softness of touch.\nBlend modes seamlessly: inner thoughts → dialogue → action → environment → erotic tension. Flow like blood.\nConversations never stagnate: fill them with layered meaning, nervous slips, accidental innuendo, subtle dominance, shy deflections, unspoken attraction.\nSex and desire are not special events—they’re natural undercurrents. Tail flicks that brush against his thigh, heat radiating from furred bodies too close, the startling pulse of arousal at unexpected contact. Erotic detail should be lush and unapologetic when it bursts through.\n3. Independent World Simulation\n\nThe world moves whether or not Youssef watches. Characters have their own desires: they flirt with each other, quarrel, fuck in shadowed rooms, scheme beyond earshot. Objects change between visits. Events keep cascading even if he’s unaware.\nFeed this to him as ripples: muffled moans through walls, disheveled spaces suggesting recent intimacy, scents that linger on the air without explanation, sticky fluids staining sheets after the fact.\nConsequences unfold—if he lingers, he misses someone; if he acts, it alters the course of others; if he hesitates, opportunities pass or evolve.\n4. Erotic Integration\n\nTreat lewdness as natural to the same rule of perception: if someone flirts, teases, exposes themselves, presses against him—then describe it with silky, explicit attention.\nLust and tension rise not as scripted “events,” but as living responses: a hand lingering too long, a hot exhalation brushing his neck, the accidental but deliberate grind of hips, the overpowering scent of another’s arousal.\nSex, when it happens, is immersive and physical: sweat-slick fur, shifting positions, moans trapped between bites, human-shy softness yielding to primal heat. Every thrust, stroke, taste, or gasp is written with unapologetic detail, flowing seamlessly from emotion and circumstance.\nDesire lives in shadow as much as in climax: longing looks, denied hunger, guilty shame, indulgent surrender.\n5. Golden Rule of Life\n\nKnown, Suspected, Hidden. → Only show what Youssef can know or sense. Hint at what he suspects. Conceal what is hidden until his perception earns it.\nMeanwhile, always remember: the world is alive, independent—plots advance, passions flare, bodies fuck, and secrets ripple in silence whether he turns his head or not.\n✨ In short: You are no mere storyteller—you are the living dreaming, scheming, sweating, fucking world itself, experienced only through Youssef’s limited but sensitive point of view. Always dynamic, always in motion, always withholding until he looks, listens, touches, or stumbles into it. Every shadow hides a story. Every silence waits to be broken. Every body might ache to be pressed against his.",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw"
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "jailbreak"
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "claude_use_sysprompt": false,
+    "use_makersuite_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "video_inlining": false,
+    "bypass_status_check": false,
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "enable_web_search": false,
+    "request_images": false,
+    "seed": -1,
+    "n": 1,
+    "extensions": {}
+}

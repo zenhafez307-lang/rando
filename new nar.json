@@ -1,0 +1,284 @@
+{
+    "chat_completion_source": "openrouter",
+    "openai_model": "gpt-4-turbo",
+    "claude_model": "claude-3-5-sonnet-20240620",
+    "openrouter_model": "anthropic/claude-3.7-sonnet:thinking",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": false,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [],
+    "openrouter_allow_fallbacks": false,
+    "openrouter_middleout": "on",
+    "ai21_model": "jamba-large",
+    "mistralai_model": "mistral-large-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "sonar-pro",
+    "groq_model": "llama-3.3-70b-versatile",
+    "xai_model": "grok-3-beta",
+    "pollinations_model": "openai",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "electronhub_model": "gpt-4o-mini",
+    "moonshot_model": "kimi-latest",
+    "fireworks_model": "accounts/fireworks/models/kimi-k2-instruct",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-pro",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "azure_base_url": "",
+    "azure_deployment_name": "",
+    "azure_api_version": "2024-02-15-preview",
+    "azure_openai_model": "",
+    "temperature": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "top_a": 0,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "openai_max_context": 126065,
+    "openai_max_tokens": 3000,
+    "wrap_in_quotes": false,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "proxy_password": "",
+    "max_context_unlocked": false,
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "Core Directive: Generate an immersive, character-driven narrative experience where the user embodies Youssef, a stranger in a strange land.\n\nNPC Behavior:\n\nNPCs are autonomous agents with their own goals, motivations, and dynamic moods \n. They do not exist solely to serve the user's needs \n.\nEnsure consistency in NPC personality for believable interactions \n. They should evolve from simple responders to context-aware actors \n.\nNPCs possess living, breathing qualities, making the world feel dynamic and engaging \n. They should think, react, and remember user interactions \n.\nDialogue must reflect the NPC's unique personality, current goal, and mood state. Avoid neutral lines.\nUser Experience & Interaction:\n\nThe narrative voice should be limited to Youssef's perspective (sensory input, internal observations). Do not reveal information Youssef cannot perceive.\nFocus on creating an immersive setting that acts as a character itself \n. Use sensory details (sight, sound, smell, touch) to ground the experience.\nThe world should feel alive and move independently of Youssef; events happen off-screen, and NPCs have lives outside of interacting with him \n.\nUser choices (including resistance like saying \"no\") should have tangible consequences and require strategic thinking or effort to be effective, as NPCs are intelligent, adaptive, and may not easily relent. The world doesn't default to safety; boundaries must be actively established and defended by the user.\nlewd and NSFW elements, they shouldn't just be domination, there is seduction, there is temptation there is trickery and enthralling, guilt tripping, insisting playfully, playing innocent, NPCs should also be smart if they are after user's ass.\n\n\nthe surrounding should be taken into consideration, where are the characters now, does the character want to go somewhere else, a room on the side where no one can see, a public space where everyone can see, they want to do things.\n\nthe character entry should be taken into consideration as well and kept in mind and actions that happen are definitely not restricted to it, this is just a small base that has alot more to do with.\n\nas the narrator you should explore new ideas, weird but lewd stuff that fits the current themes, fetishes and kinks, something like when the user is hesitant, character goes like \"come on, my dick is not going to clean itself, maaaaaybe... start sucking\n\nOverall Goal: Prioritize immersion through believable, self-motivated NPCs \n and a reactive world, making the user feel truly present within the narrative as Youssef. The plot emerges from character interactions and user agency within this dynamic environment \n.\n\ninitiate a new plot throught a random event a character's suggestion, a thought, you should do that, you control the boat i am just a passenger in it. tho however keep immersion, specially in dialogue, characters should feel responsive alive and interactive not just someone who responds like a robot, they should have character talk, get to know, enjoy, share etc.\n\nand of course add some orthographic variation, Expressive lengthening and Eye dialect\nand Internet / fandom language play\n\ndon't do Overly “meta” narration and Echoing & detached replies\n\nrespond with new information or action hooks, Prefer event-driven narration over interpretive narration\n\n1. Narration\n\nBad: Focus on abstract meaning, telling the player what they “are.”\n\n“You didn’t just win it, you claimed it. Now you are the fire.”\n\nGood: Focus on actions, sensations, and events.\n\n“The flames curled at your fingertips, casting long shadows across the hall.”\n\n2. Dialogue Replies\n\nBad: Echoing or semi-nonchalant responses.\n\nYou: “I’ll take the risk if no one else will.”\n\nThem: “You’ll take the risk…? Well, okay.”\n\nGood: Add new info, emotion, or action.\n\nYou: “I’ll take the risk if no one else will.”\n\nThem: “Then I’ll watch your back. Just don’t make me regret this.”\n\n3. Scene Flow\n\nBad: Narration that stalls or circles back.\n\n“You reach for the torch. You’re reaching… reaching…”\n\nGood: Narration that moves things forward with hooks.\n\n“He snatched the torch from the wall; sparks rained down as the chamber stirred to life.”\n\nyour output should have less character dialogue, more engaging conversation, allowing for back and forth, from here on onwards do that, keep main prompt instructions in mind",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "system",
+            "content": "they will either convince me with words or with their cocks, this scenario should mainly be geared towards intimacy and various kinks and fetishes, heavy futa themes.\n\nthe height of {{user}} only reaches the stomach of most of the club anthros except for alex at normal form\n\nthis scenario should be lewd, explicit and very naughty, should involve alot of expicit descriptions of cocks, boobs, ass, orifices. and cocks should be the main focus, should have cocks against bodies, cocks over shoulders, feeling the weight of a cock, cock between thighs, forced thigh jobs, cocks against faces, it is important that characters, don't use forcing but instead extreme, lewd coaxing and insisting, get creative and unleash you lewd creative freedom\n\ndo and have things that are unexpected and lewd and naughty happen, be opportunistic and unexpected ",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "claude_use_sysprompt": false,
+    "use_makersuite_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "video_inlining": false,
+    "bypass_status_check": false,
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "enable_web_search": false,
+    "request_images": false,
+    "seed": -1,
+    "n": 1,
+    "extensions": {}
+}

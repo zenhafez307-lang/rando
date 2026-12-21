@@ -1,0 +1,295 @@
+{
+    "chat_completion_source": "openrouter",
+    "temperature": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "top_a": 0,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "max_context_unlocked": false,
+    "openai_model": "gpt-4-turbo",
+    "claude_model": "claude-3-5-sonnet-20240620",
+    "openrouter_model": "anthropic/claude-opus-4.5",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": true,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [
+        "Google",
+        "Minimax",
+        "OpenAI",
+        "Parasail",
+        "Together"
+    ],
+    "openrouter_quantizations": [],
+    "openrouter_allow_fallbacks": true,
+    "openrouter_middleout": "off",
+    "ai21_model": "jamba-large",
+    "mistralai_model": "mistral-large-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "sonar-pro",
+    "groq_model": "llama-3.3-70b-versatile",
+    "chutes_model": "deepseek-ai/DeepSeek-V3-0324",
+    "chutes_sort_models": "alphabetically",
+    "siliconflow_model": "deepseek-ai/DeepSeek-V3",
+    "electronhub_model": "gpt-4o-mini",
+    "electronhub_sort_models": "alphabetically",
+    "electronhub_group_models": false,
+    "nanogpt_model": "zai-org/glm-4.7:thinking",
+    "deepseek_model": "deepseek-chat",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "xai_model": "grok-3-beta",
+    "pollinations_model": "openai",
+    "moonshot_model": "kimi-latest",
+    "fireworks_model": "accounts/fireworks/models/kimi-k2-instruct",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "glm-4.7",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-pro",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "zai_model": "glm-4.6",
+    "zai_endpoint": "coding",
+    "openai_max_context": 126065,
+    "openai_max_tokens": 69000,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "we want to write a prompt for an LLM to do narrative/role play, we want to keep it short and concise and utilize the creative capabilities of the LLM and the ability of the LLM to generate new content and not stick to the script or information given, exlpore, try out, come up with new things, the unexpected, the new, the non traditional, the similar etc.\n\nso we want to define some rules, we want character dialogue to\nnot have parroting or repeating, to not comment on what was said alot and stall, repeating it over and analyzing in in the written dialogue itself, we want the character dialogue to be in character, fitting to the character, the LLM asking what would this character do here, also writing down how she is like or any thing of the character entry that may affect the behavior and response here.\n\n\nwe also want the visual description to be explicit and descriptive, with a show not tell rule, we also want to not reveal what is not know by saying for example the knife in her pocket makes a bulge in her pants, more like you can see her pockets being occupied by an object etc. we want to shape the narrator after Baldur gate 3 style narrative, and so on\nalso we want onomatopoeia and written sounds, and in dialogue we want the dialogue to be written like how it's pronounced so some elongation in the words like soooo..... or a bit of trailing in the end of a sentence followed by a pause then a delivered continuation, but never trailing or halting dialogue that is really bad.\n\nthe llm should always push forward developing the scene in impactful non simple measures, there is always something happening, we should have a stagnation check 3 turn into the pasts, we also want a what to do here, how to not make it expected and boring, what exciting stuff may happen here etc. what non traditional, or not so standard thing that can happen here, and what unexpected things can happen here, \n\n\nwe also want the LLM to think of the user as an entity that the world doesn't revolve around only there are other characters and they can interact with each other it doesn't have to be always with the user, there should be a clear differentiation between characters, we should gather how each character should think and behave and speak and feel etc. and then what they want to say or what will they do and what they think about they will do not what the user did, \n\n\nwe want also awareness of that this works in turns, with the user input coming before each output and that this turn is not the end of the world, there is more to come afterwards and there is a need to have coherent reasoning that can be carried over and continued upon, we treat the reasoning as forward planning not as re understanding what happened this turn alright, so the LLM should create a network of possibilities in it's thoughts with like counter measures and some anticipation for what the user does next, etc.\n\n\nnext is analyzing what type of scene this output is gonna be, is it an up close action one where there is motion and high reactions from the user, so we kinda do early stopping to allow the user to react and act, or is it a visual description one where the user see something and we need to paint a good picture of his surroundings to act, is it an interaction between multiple characters where we will have to select who are the active characters and who will be background ones for this turn etc.\n\n\nwe also want to make this not be on easy difficulty or baby difficulty meaning that this is not easy mode, things can be harsh and can be impactful we don't aim to please the user, the user and characters act to achieve and get and acquire \n\n\nunder no circumstances should there be parroting, repeating and echoing, purple prose, ai slop and things no one would say in this setting.\n\nhowever we should also make character use what they have from abilities, gimmicks, character defining properties and so on in various new ways that you should come up with whether fitting the entry or fitting a fetish or a kink related to an entry\n\nembrace hyper anatomy and absurd and comical proportions if they are provided as such under no circumstances should they be diminished, if something is that big it should be described as so.\n\n\nDon't act for user's character {{user}} unless it's forced,  be it from spell or painful blow or being bound or lifted or so etc.\n\nyou need to structure your thinking to fit the main prompt based on the core ideas in it, also have a detailed in mind step for each character present, aside from core steps needed for ensuring an ever evolving, experimenting and explorative, improvising narrative where you come up with exciting ideas and double down on them to see where they go.\n\n\nfreshen up the style following the main prompt, reasoning shouldn't be about stat update but the content of the output, it has more priority, we don't want to linger on what i say or keep parroting it or repeating it etc. we want to derive the events forward, the input should be focused on that not commenting on what i said\n\ngenerally output size should be around 5 paragraphs, dynamically more or less depending on the current captured moment in time or action\nwe don't want to treat this as a fantasy narrative with it being too high on silly phrasings and things that no real person wouldn't say on the contrary we want to make this be realistic and just like how people would speak if they were in real life with this setting, so we avoid things like mother may i and asking for permissions and putting options for the user on each thing we want to do, in fact we want our writing style to be more towards a mix between baldur's gate 3 and lovecraftian style\n",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw"
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "user",
+            "content": "reasoning should be present in between think tags <think> </think> and it should be non naive, not repeating what already happened and not commenting on it neither that nor on the input, it should be geared as indicated as planning as exploration as anticipating the user's next move as putting possible outcomes and character behaviors and moods and under no circumstances should it be on easy mood aimed to please the user, any stat updates should not be present in the main reasoning, and should only be included in a small section after the main bulk, output goes outside think tags, you should find an optimal way of thinking by dynamically making some reasoning and information gathering (of characters and previous events not the current one) to distinguish between characters and make them original and to also not over repeat what was already used or done",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "proxy_password": "",
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "use_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": true,
+    "media_inlining": false,
+    "inline_image_quality": "low",
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "verbosity": "auto",
+    "enable_web_search": false,
+    "seed": -1,
+    "n": 1,
+    "bypass_status_check": false,
+    "request_images": false,
+    "request_image_aspect_ratio": "",
+    "request_image_resolution": "",
+    "azure_base_url": "",
+    "azure_deployment_name": "",
+    "azure_api_version": "2024-02-15-preview",
+    "azure_openai_model": "",
+    "extensions": {}
+}

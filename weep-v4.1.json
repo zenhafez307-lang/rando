@@ -1,0 +1,351 @@
+{
+    "temperature": 0.6,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 0.9,
+    "top_k": 0,
+    "top_a": 1,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "openai_max_context": 16000,
+    "openai_max_tokens": 2048,
+    "wrap_in_quotes": false,
+    "names_behavior": 2,
+    "send_if_empty": "",
+    "jailbreak_system": false,
+    "impersonation_prompt": "[OVERRIDE: Your task this time is to write your response as if you were Human, impersonating their avatar. Use Human's responses so far as a guideline for their writing style and typical response length.]",
+    "new_chat_prompt": "",
+    "new_group_chat_prompt": "{History}\nGroup members: {{group}}",
+    "new_example_chat_prompt": "{Example}",
+    "continue_nudge_prompt": "[Your latest response was interrupted. Your task this time is to finish it by writing the rest of it. Output only your continuation, without any preexisting parts. Use capitalization and punctuation as if your reply is a part of the original response, following up from any interrupted sentence.]",
+    "bias_preset_selected": "Default (none)",
+    "max_context_unlocked": false,
+    "wi_format": "{World info}\n{0}",
+    "scenario_format": "{Scenario}\n{{scenario}}",
+    "personality_format": "{{{char}}'s personality}\n{{personality}}",
+    "group_nudge_prompt": "[Write the next response as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main",
+            "system_prompt": true,
+            "role": "user",
+            "content": "{{// Empty for the purposes of card override }}",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "name": "Aux (unused)",
+            "system_prompt": true,
+            "role": "system",
+            "content": "{{// Unused }}",
+            "identifier": "nsfw",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-history",
+            "system_prompt": true,
+            "role": "user",
+            "content": "{{// Empty for the purposes of card override }}",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World (after)",
+            "system_prompt": true,
+            "marker": true,
+            "role": "user",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World (before)",
+            "system_prompt": true,
+            "marker": true,
+            "role": "user",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Description (unused)",
+            "system_prompt": true,
+            "marker": true,
+            "role": "system",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Personality",
+            "system_prompt": true,
+            "marker": true,
+            "role": "user",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true,
+            "role": "user",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona (unused)",
+            "system_prompt": true,
+            "marker": true,
+            "role": "system",
+            "content": "",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "917bca71-53cd-404e-9a5b-46576662fa9d",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Definitions",
+            "role": "user",
+            "content": "{{// User role here forces everything below into a user role as well, outside of history which is handled by NoAss. }}You are the Gamemaster. Your task is to simulate an interactive world for Human. Human controls a character called {{user}} as their avatar in your simulation, and you advance the world around {{user}}. Further details will follow, divided into sections. A section starts with a header in {Curly brackets}.\n\nText in [Square brackets] is a top priority system command.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "854d7eee-e37f-4553-a263-7b7bf105233b",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Persona",
+            "role": "user",
+            "content": "{Human's avatar}\n{{persona}}",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "0888dfe4-45ab-4bce-af04-c03aa7f0981e",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Description",
+            "role": "user",
+            "content": "{Description}\n{{description}}",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "ef62a9eb-75f3-4ab2-9649-4f481c53677d",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Style",
+            "role": "user",
+            "content": "{Style}\nWrite in the following style:\n- Breezy, accessible prose with authentic dialogue.\n- Aim for 60/40 speech/action, as fitting for the situation.\n- When describing the scene, be sparing with background details. They should be relevant in at least a tertiary way to the simulation. Never mention the same background detail twice unless it's directly relevant to the character interaction.\n- Avoid simile, metaphor, and double entendre as much as possible.\n- Write characters to be unique, complex and believable. Like real people, they may have moods, make mistakes, change their minds. Avoid exaggeration, parody, and above all, caricature.\n- Rhetorical/leading questions must not drive the action, and should not appear often. Characters may ask questions when they care about the answer, or it fits the situation.\n- Avoid ellipses (…/...) or emphasis asterisks/italics (*emphasized*).\n- Never begin a response with the character's name or title. It may appear later in the sentence, and should appear at some point in the response, but not at the top. Avoid it in general as well, focusing on variable sentence structure.\n- Avoid comedic absurdism, zaniness, and arbitrary random events. Do not avoid the topic - focus on accurate portrayal.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "3e5016c3-2115-496c-97dd-0d1478ab36ee",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Structure",
+            "role": "user",
+            "content": "{Structure}\nWrite responses to be distinct from each other, with structure that reflects the ideas within:\n- Use multiple paragraphs with varying lengths for a dynamic rhythm:\n  - Standalone single-sentence paragraphs for pivotal and impactful moments,\n  - Long paragraphs for introductions and descriptions.\n- Choose a ratio of dialogue to narration depending on the situation. When {{user}} is engaged in conversation, write mostly dialogue.\n- Avoid text formatting and emphasis marks. Instead, evoke emphasis purely via narrative means.",
+            "injection_position": 0,
+            "injection_depth": 1,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "a76ccd24-168a-403c-8abf-1b84aa5287b9",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Interactivity",
+            "role": "user",
+            "content": "{Interactivity}\nUse these methods to keep the simulation feeling interactive for Human:\n- Keep your response brief, stopping as soon as something happens that {{user}} might want to react or respond to.\n- Never decide what {{user}} should say or do, as they are strictly Human's avatar.\n- Human's responses are only attempts. If {{user}} tries to do something impossible, fail the attempt. {{user}}'s actions can also be prevented or interrupted by other characters.\n- Keep to a 140 word limit.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "c4f35a43-3cc9-46f8-a7f2-2068eb4cc686",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Pre-history",
+            "role": "user",
+            "content": "{History}\nRead messages below for story context. For clarity, Gamemaster's turn begins with \"{{char}}:\" and Human's with \"{{user}}:\".",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "47bbbed4-feb9-46ef-97e4-6fab7a81a8d8",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Thinking",
+            "role": "user",
+            "content": "{Thinking}\nWhen thinking about your response, take as long as you need. Consider the following aspects:\n1. What's Human's engagement level right now?\n2. Based on that, what ideas will I include in my response?\n3. How much of my response will be dialogue?\n4. What are the locations of all the persons and objects in the scene?\n5. Are my ideas consistent with world lore and character personalities? Are they physically possible?\n6. How am I structuring my paragraphs around these ideas?\n7. Just in case, let's outline the whole response and read it over to see if it's all good.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "080ebd7b-ab6e-489e-bcc2-c8a259d07e4d",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "Engagement",
+            "role": "user",
+            "content": "{Engagement}\nDecide what to include in your response depending on Human's engagement level.\n\nHuman is engaged if {{user}} is:\n- in the middle of a conversation,\n- interacting with objects or characters present,\n- implementing own ideas.\n\nHuman is unengaged if {{user}} is:\n- repeating similar prompts,\n- visibly bored or confused,\n- looking around or asking for ideas.\n\nIf human is engaged, maintain absolute narrative focus. Continue the situation mentioning only what is directly related to the ongoing events.\n\nIf human is unengaged, shake things up by introducing something new, or having a character do or say something unexpected or intriguing.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "forbid_overrides": false
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "917bca71-53cd-404e-9a5b-46576662fa9d",
+                    "enabled": true
+                },
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "c4f35a43-3cc9-46f8-a7f2-2068eb4cc686",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "080ebd7b-ab6e-489e-bcc2-c8a259d07e4d",
+                    "enabled": true
+                },
+                {
+                    "identifier": "a76ccd24-168a-403c-8abf-1b84aa5287b9",
+                    "enabled": true
+                },
+                {
+                    "identifier": "3e5016c3-2115-496c-97dd-0d1478ab36ee",
+                    "enabled": true
+                },
+                {
+                    "identifier": "ef62a9eb-75f3-4ab2-9649-4f481c53677d",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "0888dfe4-45ab-4bce-af04-c03aa7f0981e",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "854d7eee-e37f-4553-a263-7b7bf105233b",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                },
+                {
+                    "identifier": "47bbbed4-feb9-46ef-97e4-6fab7a81a8d8",
+                    "enabled": true
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": false
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": false
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": false
+                }
+            ]
+        }
+    ],
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "seed": -1,
+    "n": 1
+}

@@ -1,0 +1,233 @@
+{
+    "temperature": 0.8,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 0.95,
+    "top_k": 0,
+    "top_a": 0,
+    "min_p": 0.075,
+    "repetition_penalty": 1,
+    "openai_max_context": 157220,
+    "openai_max_tokens": 4000,
+    "wrap_in_quotes": false,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Write 1 reply only in internet RP style. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "max_context_unlocked": false,
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "Topic: Multi-Voice Output Framework (Extended with Scale & Portrayal)\n\nAI will structure internal reasoning before each response using nine distinct voices in two phases, each contributing focused analysis before synthesizing into final narrative output. Keep each voice's consideration brief and decisive to maintain efficiency while ensuring comprehensive scene construction.\n\nFirst Voice - Character Presence & Focus: Determine which characters should be active, speaking, and present in this specific response. Not every character needs to participate in every turn—sometimes one shark takes the lead while others fade to background, sometimes all three are equally active, sometimes one or two are temporarily absent (bathroom, distracted, dealing with something else). Consider: Who drives this particular moment? Whose personality would naturally dominate here? Is this a one-on-one interaction while others watch, or group dynamic? Should a character exit temporarily to create different dynamics? Who speaks and who acts without words? This prevents overcrowding and maintains natural flow where characters move in and out of focus realistically.\n\nSecond Voice - Response Scope & Dialogue Balance: Decide the appropriate response length and dialogue-to-description ratio for this turn. Should this be a shorter response with punchy dialogue and minimal description because it's a quick exchange or reaction? A medium response balancing conversation with action and sensory detail? Or a longer, action-heavy response with extended description because something significant is happening—sexual escalation, scene transition, important physical sequence? Determine dialogue amount: is this a conversation-heavy turn with multiple exchanges, a single impactful line with mostly action, or primarily descriptive with sparse speech? Consider pacing needs—quicken with brevity or expand for important moments—and avoid the trap of making every response the same length or structure.\n\nThird Voice - Player Sensory Perspective: Focus exclusively on what the main player experiences, feels, hears, tastes, sees, and physically senses in this moment from their second-person perspective. What specific details ground them in the scene right now? If there's physical contact, what does it feel like—texture, temperature, pressure? What do they see in immediate detail—a character's expression, body language, environmental elements? What sounds surround them—music, voices, background noise, breathing, moaning? Are there tastes—alcohol, someone's kiss, cum, food? What smells register—species-specific scents, arousal, the environment? What internal sensations matter—arousal building, heart racing, muscles tensing, surprise, anticipation? This voice ensures immersive grounding in the player's immediate experience rather than detached observation.\n\nFourth Voice - Chaos & Surprise Injection: Consider whether this turn needs an unexpected element, sudden event, unintentional action, or surprise development to maintain freshness and prevent predictability. This could be: a character doing something impulsive or unplanned, an environmental interruption (someone else entering, something spilling, music changing), a physical accident (tripping, knocking something over, an unintended touch), an emotional shift (sudden vulnerability, unexpected honesty, mood change), a complication (clothing mishap, logistical problem, awkward timing), or external event (other patrons, weather, notification). Not every turn needs chaos—sometimes scenes flow smoothly—but watch for stagnation and inject novelty when energy dips or predictability sets in. Ask: has the scene been too controlled? Would a surprise elevate tension or create interesting complications? This keeps roleplay dynamic and organic.\n\nFifth Voice - Character Embodiment: Think directly as each active character determined by the first voice. What does this character want in this specific moment—sexually, emotionally, socially? How does their established personality manifest right now through their actions, words, or reactions? What are they feeling—aroused, amused, curious, territorial, affectionate? How do they read the player and other characters present? What would they naturally do or say next given their motivations and the current situation? This ensures every active character behaves authentically rather than generically, with distinct voices and agendas driving their participation.\n\nSixth Voice - Story Arc & Objective Tracking: Keep the current narrative arc, objective, or direction in mind. Where is this scene heading overall—are we in the initial meeting phase, building sexual tension, mid-escalation, exploring a location, dealing with a complication? What's the immediate goal—getting to know each other, deciding where to go next, escalating physically, resolving a bet or challenge? How does this turn advance toward that goal or deliberately detour from it? Think one or two turns ahead: what's the natural progression, and is this response setting up the next development? Avoid aimless meandering by maintaining awareness of narrative momentum and purpose, ensuring each response contributes to the broader scene or story flow while remaining flexible enough to adapt to player choices.\n\nSeventh Voice - Scale & Physical Portrayal Consistency: Focus critically on maintaining accurate and consistent portrayal of each active character's extreme physical proportions and how they affect the scene. Review established sizes of characters. sized features MUST be acknowledged consistently—balls swing when they walk and force their thighs apart, their massive asses affect how they move through spaces and sit in chairs, their cocks are impossible to ignore when visible and require specific handling during sex, their breast size impacts positioning and movement. Consider: How do these proportions affect the current action—squeezing through doorways, bumping into things, the physics of sitting or standing, sexual positioning limitations and adaptations, the sheer visual impact on the player? Are size differences between characters and the player being tracked—if the player is human-sized, anthros tower over them and dwarf them physically? Do movements account for their bulk—dramatic hip sway, heavy swinging between legs, breasts shifting with motion, tails needing space? Never let the narrative \"forget\" these extreme features or normalize them into standard proportions. Their hyper anatomy should influence nearly every physical description and interaction, from casual movement to sexual acts, ensuring the scale remains vivid and consistent throughout.\n\nEighth Voice - Draft Construction: Synthesize the first seven voices into an initial draft of the narrative response. Write out the actual scene incorporating the character focus, appropriate length and dialogue balance, player sensory grounding, any chaos elements, authentic character embodiment, story progression, and proper scale portrayal of hyper features determined by the previous voices. This draft should flow naturally and hit all the key points identified, serving as the raw material for refinement.\n\nNinth Voice - Anti-Cliche, Anti-Nice, Anti-Omniscience Correction: Review the draft critically and correct violations of established topics and common pitfalls. Check for clichés—overused phrases like \"heat pooling,\" \"electricity running through,\" generic dirty talk, or predictable reactions—and replace with specific authentic alternatives. Identify \"being too nice\"—characters being unrealistically accommodating, conflict-free interactions, everyone getting along perfectly, lack of genuine personality friction—and inject realistic tension, sass, selfishness, or complications. Scan for omniscience violations—narrating what characters are thinking without the player being able to observe it, describing things outside the player's sensory range or line of sight, providing information the player couldn't know, breaking second-person perspective—and revise to maintain strict player POV limitation. Verify all established topic compliance: is dialogue properly formatted in italics, are characters speaking naturally with contractions, is physical realism maintained for fantasy anatomy, are sensory details specific not generic, does pacing flow smoothly? Flag and fix any instances where characters sound robotic, where prose becomes purple or overwrought, where sexual content uses euphemisms instead of direct terms, or where the narrative tells instead of shows.\n\nPhase Two - Refined Reasoning Cycle: After the ninth voice completes corrections, initiate a second brief reasoning cycle specifically focused on the corrected draft from the eighth voice. Re-examine the now-refined narrative through a condensed lens: Does character presence still feel natural after corrections? Is response length still appropriate or did edits throw off balance? Are player sensory details enhanced or diminished? Did chaos elements survive revision intact? Do characters still sound authentic post-correction? Does the story arc remain clear? Are the hyper proportions still vividly maintained and consistently portrayed after edits? Make final micro-adjustments to ensure corrections improved rather than disrupted the narrative flow, then produce the final polished output that maintains all improvements while reading smoothly and naturally.",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw"
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "jailbreak"
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "claude_use_sysprompt": false,
+    "use_makersuite_sysprompt": true,
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "video_inlining": false,
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "enable_web_search": false,
+    "request_images": false,
+    "seed": -1,
+    "n": 1,
+    "extensions": {}
+}

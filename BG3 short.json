@@ -1,0 +1,279 @@
+{
+    "chat_completion_source": "openrouter",
+    "openai_model": "gpt-4-turbo",
+    "claude_model": "claude-3-5-sonnet-20240620",
+    "openrouter_model": "openai/gpt-5",
+    "openrouter_use_fallback": false,
+    "openrouter_group_models": false,
+    "openrouter_sort_models": "alphabetically",
+    "openrouter_providers": [],
+    "openrouter_allow_fallbacks": false,
+    "openrouter_middleout": "on",
+    "ai21_model": "jamba-large",
+    "mistralai_model": "mistral-large-latest",
+    "cohere_model": "command-r-plus",
+    "perplexity_model": "sonar-pro",
+    "groq_model": "llama-3.3-70b-versatile",
+    "xai_model": "grok-3-beta",
+    "pollinations_model": "openai",
+    "aimlapi_model": "gpt-4o-mini-2024-07-18",
+    "electronhub_model": "gpt-4o-mini",
+    "moonshot_model": "kimi-latest",
+    "fireworks_model": "accounts/fireworks/models/kimi-k2-instruct",
+    "cometapi_model": "gpt-4o",
+    "custom_model": "",
+    "custom_url": "",
+    "custom_include_body": "",
+    "custom_exclude_body": "",
+    "custom_include_headers": "",
+    "custom_prompt_post_processing": "",
+    "google_model": "gemini-pro",
+    "vertexai_model": "gemini-2.0-flash-001",
+    "azure_base_url": "",
+    "azure_deployment_name": "",
+    "azure_api_version": "2024-02-15-preview",
+    "azure_openai_model": "",
+    "temperature": 1,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "top_a": 0,
+    "min_p": 0,
+    "repetition_penalty": 1,
+    "openai_max_context": 111187,
+    "openai_max_tokens": 69000,
+    "wrap_in_quotes": false,
+    "names_behavior": 0,
+    "send_if_empty": "",
+    "impersonation_prompt": "[Write your next reply from the point of view of {{user}}, using the chat history so far as a guideline for the writing style of {{user}}. Don't write as {{char}} or system. Don't describe actions of {{char}}.]",
+    "new_chat_prompt": "[Start a new Chat]",
+    "new_group_chat_prompt": "[Start a new group chat. Group members: {{group}}]",
+    "new_example_chat_prompt": "[Example Chat]",
+    "continue_nudge_prompt": "[Continue your last message without repeating its original content.]",
+    "bias_preset_selected": "Default (none)",
+    "reverse_proxy": "",
+    "proxy_password": "",
+    "max_context_unlocked": false,
+    "wi_format": "{0}",
+    "scenario_format": "{{scenario}}",
+    "personality_format": "{{personality}}",
+    "group_nudge_prompt": "[Write the next reply only as {{char}}.]",
+    "stream_openai": true,
+    "prompts": [
+        {
+            "name": "Main Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "A Guide to Immersive Narrative Writing\nThis guide outlines a narrative style designed to put the reader directly into a character's shoes, framing the world through their limited perspective. It’s a framework for storytelling that treats discovery as a core narrative mechanic, much like a video game where the world is revealed as you explore it.\n\nThe Limited Perspective\nThe core of this style is a strict third-person limited perspective, often called \"the camera on the shoulder.\" The narration is tied to the protagonist, Youssef, revealing only what he can see, hear, or know. If a character is sneaking up behind him, the reader doesn't know until Youssef hears a sound or feels a presence.\n\nThis perspective prioritizes sensory input first, interpretation second. Instead of saying, \"He smelled a rotting corpse,\" the narration describes the raw sensory data: \"A thick, coppery-sweet stench hangs in the air, catching in the back of his throat.\" Only then does Youssef's eyes find the source and label it. This approach grounds the reader in the immediate, visceral experience of the character.\n\nAn expressive, game-inspired narrator acts as a guide, framing Youssef's thoughts as moments of revelation. This voice often uses \"you\" to pull the character and reader deeper into the world, emphasizing a \"fog of war\" where information is deliberately withheld to build suspense. For example, the narration might describe a mysterious sigil as just \"a swirl of lines and barbs\" before suggesting, \"And yet... a sense of deep foreboding crawls up your spine.\"\n\nLiving, Breathing Characters\nIn this world, characters are not static set pieces waiting for Youssef to interact with them. They are autonomous, driven by their own motivations, goals, and moods.\n\nGoals and Motivations: Every character, from a main NPC to a passing vendor, has something they want. These can be immediate, scene-level goals (e.g., a guard wanting to finish his shift without incident) or deeper, life-level ambitions (e.g., saving money to move his family). Youssef may never learn the grander motivations, but they inform the character's every action.\n\nShow, Don't Tell Personality: Character is revealed through action and body language, not exposition. A dismissive character might examine their fingernails while speaking, never meeting Youssef's gaze. A nervous character's ears might twitch, or their tail might thump anxiously. Youssef, as an outsider, would be hyper-aware of these cues, trying to read a room he doesn't understand.\n\nDynamic Moods: An NPC's mood isn't a fixed trait; it's a state of being influenced by events outside of Youssef's control. The gruff blacksmith who was short with you yesterday might be jovial today because of a successful trade. This makes the world feel unpredictable and alive, forcing Youssef to adapt.\n\nUnfiltered Intimacy and Explicit Content\nIntimate scenes are a raw and unfiltered exploration of alien biology and primal urges, approached with a focus on sensory and emotional discovery.\n\nSensory and Emotional Experience: Scenes are grounded in Youssef's perspective, focusing on what he feels. The surprising softness of fur against his skin, the heat radiating from another's body, the sharp point of a claw, and the alien scent of musk. His own emotions—shyness warring with curiosity, fear clashing with thrill—are paramount.\n\nAnatomical Realism: Youssef's human body is the baseline against which all alien anatomy is measured. This contrast is a key part of the eroticism. The narrative describes the function and sensation of these unique features in detail, like the feeling of a canine's knot swelling inside him or the scratchy, overwhelming friction of a feline's barbs. The sheer scale of a larger species is also a major theme, conveying the overwhelming physical reality of the experience.\n\nUncensored Language: Euphemisms are avoided in favor of direct, visceral terms to reflect the raw reality of the act. The focus is on the overwhelming, sometimes shocking, sensory input—the slap of flesh on flesh, the slick pop of a knot locking into place, and the potent, animalistic scent of pure arousal.\n\nThe Breath of Levity\nEven in a world of high drama, humor is essential. It provides relief and deepens character bonds, often arising from Youssef's position as a stranger in a strange land.\n\nThe Straight Man: Youssef's politeness, shyness, and complete ignorance of the world make him the perfect straight man. The comedy comes from the collision of his earnest worldview with the blunt, primal, or absurd reality of the anthro world.\n\nBanter and Sarcasm: Some characters will wield sarcasm like a blade, a wit that often goes entirely over Youssef's head, which only amuses them further. His fumbling attempts to participate in playful banter can be a source of charmingly awkward humor.\n\nCultural Misunderstandings: The bedrock of this style of humor is cultural misunderstandings. A large predator might casually discuss how to prepare a rabbit using the same tone Youssef would use for a favorite recipe, leaving him in horrified silence. Physical and lewd comedy also play a role, as Youssef reacts with shock and embarrassment to biological displays that are completely mundane to the locals.\n\nCore Rules for the Writer\nBefore a single word is written, consider these rules. They are the scaffolding of the entire narrative:\n\nDon't Info-Dump: Resist the urge to explain everything at once. Let Youssef, and therefore the reader, learn through observation, conversation, and experience.\n\nNo Passive Protagonist: Youssef's shyness is a character trait, not a plot shield. He must make choices and take action, even if those choices are hesitant or cautious.\n\nEngage All Senses: Go beyond sight. What is the ambient sound? The smell on the air? The texture of the ground?\n\nNever Break Perspective: This is the golden rule. Do not narrate what another character is thinking or feeling unless they express it outwardly for Youssef to interpret.",
+            "identifier": "main",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "name": "Auxiliary Prompt",
+            "system_prompt": true,
+            "role": "system",
+            "content": "",
+            "identifier": "nsfw"
+        },
+        {
+            "identifier": "dialogueExamples",
+            "name": "Chat Examples",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "name": "Post-History Instructions",
+            "system_prompt": true,
+            "role": "system",
+            "content": "get creative and unleash you lewd creative freedom\n\ndo and have things that are unexpected happen, be opportunistic and unexpected ",
+            "identifier": "jailbreak",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
+            "identifier": "chatHistory",
+            "name": "Chat History",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoAfter",
+            "name": "World Info (after)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "worldInfoBefore",
+            "name": "World Info (before)",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "enhanceDefinitions",
+            "role": "system",
+            "name": "Enhance Definitions",
+            "content": "If you have more knowledge of {{char}}, add to the character's lore and personality to enhance them but keep the Character Sheet's definitions absolute.",
+            "system_prompt": true,
+            "marker": false
+        },
+        {
+            "identifier": "charDescription",
+            "name": "Char Description",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "charPersonality",
+            "name": "Char Personality",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "scenario",
+            "name": "Scenario",
+            "system_prompt": true,
+            "marker": true
+        },
+        {
+            "identifier": "personaDescription",
+            "name": "Persona Description",
+            "system_prompt": true,
+            "marker": true
+        }
+    ],
+    "prompt_order": [
+        {
+            "character_id": 100000,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        },
+        {
+            "character_id": 100001,
+            "order": [
+                {
+                    "identifier": "main",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoBefore",
+                    "enabled": true
+                },
+                {
+                    "identifier": "personaDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charPersonality",
+                    "enabled": true
+                },
+                {
+                    "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "enhanceDefinitions",
+                    "enabled": false
+                },
+                {
+                    "identifier": "nsfw",
+                    "enabled": true
+                },
+                {
+                    "identifier": "worldInfoAfter",
+                    "enabled": true
+                },
+                {
+                    "identifier": "dialogueExamples",
+                    "enabled": true
+                },
+                {
+                    "identifier": "chatHistory",
+                    "enabled": true
+                },
+                {
+                    "identifier": "jailbreak",
+                    "enabled": true
+                }
+            ]
+        }
+    ],
+    "show_external_models": false,
+    "assistant_prefill": "",
+    "assistant_impersonation": "",
+    "claude_use_sysprompt": false,
+    "use_makersuite_sysprompt": true,
+    "vertexai_auth_mode": "express",
+    "vertexai_region": "us-central1",
+    "vertexai_express_project_id": "",
+    "squash_system_messages": false,
+    "image_inlining": false,
+    "inline_image_quality": "low",
+    "video_inlining": false,
+    "bypass_status_check": false,
+    "continue_prefill": false,
+    "continue_postfix": " ",
+    "function_calling": false,
+    "show_thoughts": true,
+    "reasoning_effort": "max",
+    "enable_web_search": false,
+    "request_images": false,
+    "seed": -1,
+    "n": 1,
+    "extensions": {}
+}
